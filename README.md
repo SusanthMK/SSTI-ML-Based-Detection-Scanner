@@ -1,1 +1,1 @@
-# SSTI-ML-Based-Detection-Scanner
+# SSTI-ML-Based-Vulnerability-Detection-Scanner
